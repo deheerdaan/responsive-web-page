@@ -1,0 +1,32 @@
+# Node modules folder
+node_modules/
+
+# Logs
+logs/
+*.log
+npm-debug.log*
+
+# Build directories
+/dist/
+/build/
+
+# Mac system files
+.DS_Store
+
+# Windows system files
+Thumbs.db
+
+# Environment variables
+.env
+
+# Sass cache (if using Sass with CSS)
+/.sass-cache
+
+# Temporary files
+*.tmp
+*.swp
+
+# IDE specific files
+.vscode/
+.idea/
+*.sublime-workspace
